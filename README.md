@@ -19,11 +19,11 @@ I focus on permissions, request routing, safe changes, and recovery when systems
 **Recent writing**
 
 <!-- recent_posts starts -->
+• [RAG 切片策略：让结论与适用条件落在同一块](https://blog.mlxb.cc/ai/rag-chunking-strategies/) — 2026-12-09<br>
 • [MySQL 从底层原理到面试精通：一张架构图与五大核心场景](https://blog.mlxb.cc/java/03-middleware/3-mysql-index-optimization/) — 2026-12-03<br>
 • [常见开源中间件分类速查](https://blog.mlxb.cc/middleware/) — 2026-12-02<br>
 • [从一笔订单到一次推荐：图解大数据处理全流程](https://blog.mlxb.cc/architecture/big-data-processing-flow/) — 2026-11-26<br>
-• [IPv4 地址范围与作用](https://blog.mlxb.cc/network/ipv4-address-ranges/) — 2026-11-26<br>
-• [[Git] 22 端口被网络代理禁用](https://blog.mlxb.cc/network/git-ssh-over-https/) — 2026-11-26
+• [IPv4 地址范围与作用](https://blog.mlxb.cc/network/ipv4-address-ranges/) — 2026-11-26
 <!-- recent_posts ends -->
 
 </td>
